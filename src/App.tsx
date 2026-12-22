@@ -238,7 +238,7 @@ function PlayerShell() {
     <main className="fixed inset-0 w-full h-full overflow-hidden bg-[#0b0914]">
       <iframe
         ref={iframeRef}
-        src="/assets/aistudio/Fix_and_Restore_Every_Item_in_Player_214c71a6.html"
+        src="/assets/aistudio/Fix_and_Restore_Every_Item_in_Player_214c71a6.html?v=1.3.0"
         title="GlassKit Audio Player"
         allow="autoplay; microphone; display-capture"
         scrolling="no"
